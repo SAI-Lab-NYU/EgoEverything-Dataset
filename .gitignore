@@ -1,0 +1,4 @@
+Data/
+*.pyc
+__pycache__/
+AriaEveryday_Activities_vqa.json
