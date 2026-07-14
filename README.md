@@ -1,12 +1,18 @@
-# EgoEverything
-
+# EgoEverything [![ECCV 2026](https://img.shields.io/badge/ECCV-2026-brown.svg)](https://arxiv.org/abs/2604.08342) 
 ## Overview
 
 This repository provides the dataset generation and evaluation code for **EgoEverything**, a benchmark for human behavior inspired long-context egocentric video understanding in AR environments.
 
-[![ECCV 2026](https://img.shields.io/badge/ECCV-2026-brown.svg)](https://arxiv.org/abs/2604.08342) [**EgoEverything: A Benchmark for Human Behavior Inspired Long Context Egocentric Video Understanding in AR Environment**](https://arxiv.org/abs/2604.08342)  
+[**EgoEverything: A Benchmark for Human Behavior Inspired Long Context Egocentric Video Understanding in AR Environment**](https://arxiv.org/abs/2604.08342)  
 Qiance Tang, Ziqi Wang, Jieyu Lin, Ziyun Li, Barbara De Salvo, Sai Qian Zhang  
 arXiv:2604.08342, 2026
+
+## Data Download
+
+Download the source egocentric video datasets from their official Project Aria pages:
+
+- [Aria Everyday Activities (AEA)](https://www.projectaria.com/datasets/aea/)
+- [Nymeria](https://www.projectaria.com/datasets/nymeria/)
 
 ## VQA Generation Pipeline
 
