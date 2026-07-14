@@ -1,11 +1,17 @@
-# EgoEverything [![ECCV 2026](https://img.shields.io/badge/ECCV-2026-brown.svg)](https://arxiv.org/abs/2604.08342) 
+# EgoEverything [![ECCV 2026](https://img.shields.io/badge/ECCV-2026-brown.svg)](https://arxiv.org/abs/2604.08342) [![Hugging Face Dataset](https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Dataset-yellow)](https://huggingface.co/datasets/roxqtang/EgoEverything)
 ## Overview
 
 This repository provides the dataset generation and evaluation code for **EgoEverything**, a benchmark for human behavior inspired long-context egocentric video understanding in AR environments.
 
-[**EgoEverything: A Benchmark for Human Behavior Inspired Long Context Egocentric Video Understanding in AR Environment**](https://arxiv.org/abs/2604.08342)  
-Qiance Tang, Ziqi Wang, Jieyu Lin, Ziyun Li, Barbara De Salvo, Sai Qian Zhang  
+<div align="left">
+<a href="https://arxiv.org/abs/2604.08342"><strong>EgoEverything: A Benchmark for Human Behavior Inspired Long Context Egocentric Video Understanding in AR Environment</strong></a><br><br>
+Qiance Tang<sup>1,†</sup>, Ziqi Wang<sup>1,†</sup>, Jieyu Lin<sup>2</sup>, Ziyun Li<sup>2</sup>, Barbara De Salvo<sup>2</sup>, and Sai Qian Zhang<sup>1,‡</sup><br>
+<sup>1</sup> New York University,
+<sup>2</sup> Meta Reality Labs<br>
+<sup>†</sup> Equal contribution.
+<sup>‡</sup> Corresponding author.<br>
 arXiv:2604.08342, 2026
+</div>
 
 ## Data Download
 
