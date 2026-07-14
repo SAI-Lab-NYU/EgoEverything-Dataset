@@ -10,7 +10,7 @@ Qiance Tang<sup>1,†</sup>, Ziqi Wang<sup>1,†</sup>, Jieyu Lin<sup>2</sup>, Z
 <sup>2</sup> Meta Reality Labs<br>
 <sup>†</sup> Equal contribution.
 <sup>‡</sup> Corresponding author.<br>
-arXiv:2604.08342, 2026
+
 </div>
 
 ## Data Download
@@ -351,4 +351,11 @@ Includes:
 
 ## License
 
-See repository root for license information.
+The source code in this repository is released under the [MIT License](LICENSE).
+
+The EgoEverything annotations and metadata are released under the [Creative Commons Attribution-NonCommercial 4.0 International License](https://creativecommons.org/licenses/by-nc/4.0/), subject to the licenses and terms of the underlying source datasets. EgoEverything does not redistribute the original source videos:
+
+- Aria Everyday Activities (AEA) data is governed by the [Aria Everyday Activities Dataset License Agreement](https://www.projectaria.com/datasets/aea/license/).
+- Nymeria data is governed by the [CC BY-NC 4.0 License](https://creativecommons.org/licenses/by-nc/4.0/).
+
+Users must obtain the source datasets from their official Project Aria pages and comply with their respective license, attribution, and citation requirements. See [DATA_LICENSE.md](DATA_LICENSE.md) for details.
